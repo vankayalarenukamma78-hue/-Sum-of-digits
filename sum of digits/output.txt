@@ -1,0 +1,5 @@
+Enter a number: 9876
+Calculation
+9 + 8 + 7 + 6 = 30
+Output
+Sum of digits: 30
